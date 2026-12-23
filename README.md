@@ -63,4 +63,4 @@ GitHub Actions runs these checks on every push. See the [validation record](docs
 
 ## Copyright
 
-See [COPYRIGHT.md](COPYRIGHT.md). No open-source license is granted. Third-party works remain the property of their rights holders.
+You may download, install, use and share unmodified copies of these materials free of charge. Modifying or selling them requires written permission. See [COPYRIGHT.md](COPYRIGHT.md) for the exact terms. This is not an open-source license. Third-party works remain the property of their rights holders.
